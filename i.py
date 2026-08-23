@@ -66,61 +66,64 @@
 #practice questions
 
 #sum of three numbers
-a = 5
-b = 2
-c = 6
+# a = 5
+# b = 2
+# c = 6
 
-sum = a + b + c
-print("sum =",sum)
+# sum = a + b + c
+# print("sum =",sum)
 
 
 #insert three values in the list
-my_list = [15, 25, 36]
+# my_list = [15, 25, 36]
 
-my_list.insert(1, 15,)
+# my_list.insert(1, 15,)
 
-print(my_list)
+# print(my_list)
 
-my_list = []
+# my_list = []
 
-my_list.append(10)
-my_list.append(20)
-my_list.append(30)
+# my_list.append(10)
+# my_list.append(20)
+# my_list.append(30)
 
-print(my_list)
+# print(my_list)
 
 
 #createa a dictionory having 5 elements in it
 
-student = {
-    "name": "John",
-    "age": 20,
-    "course": "Python",
-    "city": "Chennai",
-    "marks": 85
-}
+# student = {
+#     "name": "John",
+#     "age": 20,
+#     "course": "Python",
+#     "city": "Chennai",
+#     "marks": 85
+# }
 
-print(student)
+# print(student)
 
 
 #create alist and sort it
 
-num = [1, 10, 18]
-num.sort()
+# num = [1, 10, 18]
+# num.sort()
 
-print(num)
+# print(num)
 
 
-numbers = [50, 20, 40, 10, 30]
+# numbers = [50, 20, 40, 10, 30]
 
-numbers.sort()
+# numbers.sort()
 
-print(numbers)
+# print(numbers)
 
-#createa list and creatae a append in it
+# #createa list and creatae a append in it
 
-names  = ["asha","aahil","kiran","innu"]
+# names  = ["asha","aahil","kiran","innu"]
 
-names.append("karthik")
+# names.append("karthik")
 
-print(names)
+# print(names)
+
+
+
